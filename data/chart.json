@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-11-29T14:59:26Z",
+  "generated_at": "2026-11-29T15:04:30Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
-    {
-      "ts": 1794884400000,
-      "open": 64507.2,
-      "high": 65212.1,
-      "low": 64485.3,
-      "close": 65057.4
-    },
     {
       "ts": 1794888000000,
       "open": 65057.4,
@@ -2101,7 +2094,14 @@
       "open": 59672.7,
       "high": 60192.2,
       "low": 59557.7,
-      "close": 59959.5
+      "close": 59930.6
+    },
+    {
+      "ts": 1795964400000,
+      "open": 59930.5,
+      "high": 59932.6,
+      "low": 59857.3,
+      "close": 59902.2
     }
   ],
   "markers": [
@@ -2168,24 +2168,6 @@
       "action": "exit",
       "reason": "stop_loss",
       "strategy": "trend-long-short"
-    },
-    {
-      "ts": 1795323600000,
-      "price": 58896.23715,
-      "side": "sell",
-      "action": "entry",
-      "reason": "backtest short entry",
-      "strategy": "trend-long-short",
-      "source": "backtest"
-    },
-    {
-      "ts": 1795334400000,
-      "price": 60127.46418867751,
-      "side": "buy",
-      "action": "exit",
-      "reason": "stop_loss",
-      "strategy": "trend-long-short",
-      "source": "backtest"
     }
   ],
   "backtest": {
@@ -2217,18 +2199,18 @@
     },
     "report": {
       "starting_cash": 10000.0,
-      "ending_cash": 9943.794742827118,
-      "total_return_pct": -0.5620525717288216,
-      "max_drawdown_pct": 0.5620525717288183,
-      "trades": 1,
-      "win_rate_pct": 0.0,
-      "profit_factor": 0.0,
-      "avg_trade_pnl": -56.20525717288182,
-      "worst_trade_pnl": -56.20525717288182,
-      "best_trade_pnl": -56.20525717288182,
-      "consecutive_losses": 1,
-      "total_fees": 4.954455898560319,
-      "total_funding_cost": 0.0
+      "ending_cash": 10000.0,
+      "total_return_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "trades": 0,
+      "win_rate_pct": 0,
+      "profit_factor": 0,
+      "avg_trade_pnl": 0,
+      "worst_trade_pnl": 0,
+      "best_trade_pnl": 0,
+      "consecutive_losses": 0,
+      "total_fees": 0,
+      "total_funding_cost": 0
     }
   },
   "validation": {
