@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:53:00Z",
+  "generated_at": "2026-12-02T05:58:04Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
@@ -2101,7 +2101,7 @@
       "open": 60155.8,
       "high": 60261.3,
       "low": 59806.9,
-      "close": 59822.8
+      "close": 59879.3
     }
   ],
   "markers": [
