@@ -1,5 +1,25 @@
 [
   {
+    "published_at": "2026-12-09T11:47:35Z",
+    "source": "quant-trading-okx",
+    "mode": "paper",
+    "payload_type": "decision",
+    "payload": {
+      "action": "hold",
+      "strategy": "trend-long-short",
+      "instId": "BTC-USDT",
+      "signal": "hold",
+      "reason": "no trend cross",
+      "stop_price": null,
+      "take_profit_price": null,
+      "regime": "neutral",
+      "size_multiplier": 0.0,
+      "last_close": 48507.4,
+      "execute": false,
+      "state_path": "data/auto_trade_state.json"
+    }
+  },
+  {
     "published_at": "2026-12-09T11:42:31Z",
     "source": "quant-trading-okx",
     "mode": "paper",
@@ -2716,35 +2736,6 @@
   },
   {
     "published_at": "2026-12-09T03:25:58Z",
-    "source": "quant-trading-okx",
-    "mode": "paper",
-    "payload_type": "decision",
-    "payload": {
-      "action": "hold_position",
-      "strategy": "trend-long-short",
-      "instId": "BTC-USDT",
-      "position": {
-        "strategy": "trend-long-short",
-        "inst_id": "BTC-USDT",
-        "side": "long",
-        "size": 0.02444882736360012,
-        "entry_price": 47416.8,
-        "entry_ts": 1796774400000,
-        "stop_price": 46394.25607066536,
-        "take_profit_price": 48950.61589400197,
-        "reason": "uptrend SMA cross; regime=neutral"
-      },
-      "decision": {
-        "should_exit": false,
-        "reason": "hold_position",
-        "exit_price": null
-      },
-      "execute": false,
-      "state_path": "data/auto_trade_state.json"
-    }
-  },
-  {
-    "published_at": "2026-12-09T03:20:54Z",
     "source": "quant-trading-okx",
     "mode": "paper",
     "payload_type": "decision",
