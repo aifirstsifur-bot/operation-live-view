@@ -1,5 +1,5 @@
 {
-  "published_at": "2026-12-12T19:47:30Z",
+  "published_at": "2026-12-12T19:52:33Z",
   "source": "quant-trading-okx",
   "mode": "paper",
   "payload_type": "decision",
@@ -11,9 +11,9 @@
     "reason": "no trend cross",
     "stop_price": null,
     "take_profit_price": null,
-    "regime": "bullish",
+    "regime": "neutral",
     "size_multiplier": 0.0,
-    "last_close": 47770.0,
+    "last_close": 47762.1,
     "execute": false,
     "state_path": "data/auto_trade_state.json"
   }
