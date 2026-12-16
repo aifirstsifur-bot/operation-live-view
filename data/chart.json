@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:37:14Z",
+  "generated_at": "2026-12-16T15:42:18Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
@@ -2100,8 +2100,8 @@
       "ts": 1797433200000,
       "open": 43449.8,
       "high": 43458.4,
-      "low": 42845.7,
-      "close": 42878.6
+      "low": 42668.0,
+      "close": 42698.2
     }
   ],
   "markers": [
@@ -2191,6 +2191,14 @@
       "side": "sell",
       "action": "entry",
       "reason": "downtrend SMA cross; regime=defensive",
+      "strategy": "trend-long-short"
+    },
+    {
+      "ts": 1797433200000,
+      "price": 42827.92026494445,
+      "side": "buy",
+      "action": "exit",
+      "reason": "take_profit",
       "strategy": "trend-long-short"
     },
     {
