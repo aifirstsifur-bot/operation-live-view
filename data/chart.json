@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-16T04:59:35Z",
+  "generated_at": "2026-12-16T05:04:38Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
-    {
-      "ts": 1796317200000,
-      "open": 54061.3,
-      "high": 54237.4,
-      "low": 52800.1,
-      "close": 52817.2
-    },
     {
       "ts": 1796320800000,
       "open": 52812.6,
@@ -2101,7 +2094,14 @@
       "open": 44832.0,
       "high": 45241.6,
       "low": 44832.0,
-      "close": 45046.0
+      "close": 45059.7
+    },
+    {
+      "ts": 1797397200000,
+      "open": 45057.6,
+      "high": 45230.6,
+      "low": 45024.9,
+      "close": 45117.9
     }
   ],
   "markers": [
@@ -2204,7 +2204,7 @@
     },
     {
       "ts": 1796810400000,
-      "price": 48941.90534751326,
+      "price": 48941.894199669165,
       "side": "sell",
       "action": "exit",
       "reason": "take_profit",
@@ -2221,8 +2221,8 @@
       "source": "backtest"
     },
     {
-      "ts": 1797393600000,
-      "price": 45068.523,
+      "ts": 1797397200000,
+      "price": 45140.45895,
       "side": "buy",
       "action": "exit",
       "reason": "end_of_data",
@@ -2259,17 +2259,17 @@
     },
     "report": {
       "starting_cash": 10000.0,
-      "ending_cash": 10019.125025946229,
-      "total_return_pct": 0.19125025946229446,
-      "max_drawdown_pct": 0.16350191661507993,
+      "ending_cash": 10015.803173339149,
+      "total_return_pct": 0.1580317333914838,
+      "max_drawdown_pct": 0.16350307583220688,
       "trades": 2,
       "win_rate_pct": 50.0,
-      "profit_factor": 2.23445802397917,
-      "avg_trade_pnl": 9.562512973114544,
-      "worst_trade_pnl": -15.492649871221381,
-      "best_trade_pnl": 34.61767581745047,
+      "profit_factor": 1.8399472800593473,
+      "avg_trade_pnl": 7.901586669574318,
+      "worst_trade_pnl": -18.814482425649437,
+      "best_trade_pnl": 34.61765576479807,
       "consecutive_losses": 0,
-      "total_fees": 6.445054832215357,
+      "total_fees": 6.448389379414996,
       "total_funding_cost": 0.0
     }
   },
