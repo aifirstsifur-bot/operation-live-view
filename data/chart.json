@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-16T00:56:38Z",
+  "generated_at": "2026-12-16T01:01:43Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
-    {
-      "ts": 1796302800000,
-      "open": 51427.7,
-      "high": 52820.0,
-      "low": 51373.4,
-      "close": 52481.9
-    },
     {
       "ts": 1796306400000,
       "open": 52481.8,
@@ -2101,7 +2094,14 @@
       "open": 44306.4,
       "high": 44734.4,
       "low": 44130.0,
-      "close": 44429.9
+      "close": 44473.5
+    },
+    {
+      "ts": 1797382800000,
+      "open": 44473.1,
+      "high": 44478.4,
+      "low": 44386.1,
+      "close": 44400.5
     }
   ],
   "markers": [
@@ -2186,6 +2186,14 @@
       "strategy": "trend-long-short"
     },
     {
+      "ts": 1797382800000,
+      "price": 44400.5,
+      "side": "sell",
+      "action": "entry",
+      "reason": "downtrend SMA cross; regime=defensive",
+      "strategy": "trend-long-short"
+    },
+    {
       "ts": 1796774400000,
       "price": 47394.4854,
       "side": "buy",
@@ -2196,10 +2204,28 @@
     },
     {
       "ts": 1796810400000,
-      "price": 48941.949834096646,
+      "price": 48941.949541469316,
       "side": "sell",
       "action": "exit",
       "reason": "take_profit",
+      "strategy": "trend-long-short",
+      "source": "backtest"
+    },
+    {
+      "ts": 1797382800000,
+      "price": 44378.299750000006,
+      "side": "sell",
+      "action": "entry",
+      "reason": "backtest short entry",
+      "strategy": "trend-long-short",
+      "source": "backtest"
+    },
+    {
+      "ts": 1797382800000,
+      "price": 44422.700249999994,
+      "side": "buy",
+      "action": "exit",
+      "reason": "end_of_data",
       "strategy": "trend-long-short",
       "source": "backtest"
     }
@@ -2233,17 +2259,17 @@
     },
     "report": {
       "starting_cash": 10000.0,
-      "ending_cash": 10034.617755836725,
-      "total_return_pct": 0.3461775583672555,
-      "max_drawdown_pct": 0.16349729080718065,
-      "trades": 1,
-      "win_rate_pct": 100.0,
-      "profit_factor": 0,
-      "avg_trade_pnl": 34.61775583672587,
-      "worst_trade_pnl": 34.61775583672587,
-      "best_trade_pnl": 34.61775583672587,
+      "ending_cash": 10028.243073121917,
+      "total_return_pct": 0.2824307312191632,
+      "max_drawdown_pct": 0.16349732123433236,
+      "trades": 2,
+      "win_rate_pct": 50.0,
+      "profit_factor": 5.4305068530333225,
+      "avg_trade_pnl": 14.121536560957978,
+      "worst_trade_pnl": -6.37468218846778,
+      "best_trade_pnl": 34.617755310383735,
       "consecutive_losses": 0,
-      "total_fees": 2.298178517490237,
+      "total_fees": 6.547967064188528,
       "total_funding_cost": 0.0
     }
   },
