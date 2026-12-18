@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-18T09:57:39Z",
+  "generated_at": "2026-12-18T10:02:42Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
-    {
-      "ts": 1796508000000,
-      "open": 43667.2,
-      "high": 44035.9,
-      "low": 42800.0,
-      "close": 42900.0
-    },
     {
       "ts": 1796511600000,
       "open": 42899.9,
@@ -2101,7 +2094,14 @@
       "open": 44714.4,
       "high": 44765.5,
       "low": 44376.4,
-      "close": 44461.7
+      "close": 44413.5
+    },
+    {
+      "ts": 1797588000000,
+      "open": 44412.5,
+      "high": 44420.1,
+      "low": 44250.0,
+      "close": 44362.2
     }
   ],
   "markers": [
@@ -2220,7 +2220,7 @@
     },
     {
       "ts": 1797433200000,
-      "price": 43212.758253380176,
+      "price": 43212.758258285794,
       "side": "buy",
       "action": "exit",
       "reason": "take_profit",
@@ -2237,8 +2237,8 @@
       "source": "backtest"
     },
     {
-      "ts": 1797584400000,
-      "price": 44483.93085,
+      "ts": 1797588000000,
+      "price": 44384.38109999999,
       "side": "buy",
       "action": "exit",
       "reason": "end_of_data",
@@ -2275,17 +2275,17 @@
     },
     "report": {
       "starting_cash": 10000.0,
-      "ending_cash": 10068.10996977606,
-      "total_return_pct": 0.681099697760601,
-      "max_drawdown_pct": 0.16051397072154275,
+      "ending_cash": 10072.405189837242,
+      "total_return_pct": 0.7240518983724131,
+      "max_drawdown_pct": 0.16051397120156105,
       "trades": 2,
-      "win_rate_pct": 50.0,
-      "profit_factor": 37.815452632718014,
-      "avg_trade_pnl": 34.05498488803055,
-      "worst_trade_pnl": -1.8500375496003423,
-      "best_trade_pnl": 69.96000732566145,
+      "win_rate_pct": 100.0,
+      "profit_factor": 0,
+      "avg_trade_pnl": 36.2025949186209,
+      "worst_trade_pnl": 2.4451825270662995,
+      "best_trade_pnl": 69.96000731017551,
       "consecutive_losses": 0,
-      "total_fees": 7.883993623035771,
+      "total_fees": 7.879702706577644,
       "total_funding_cost": 0.0
     }
   },
