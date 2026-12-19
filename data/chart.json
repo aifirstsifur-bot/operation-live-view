@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-19T15:58:57Z",
+  "generated_at": "2026-12-19T16:04:01Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
-    {
-      "ts": 1796616000000,
-      "open": 47205.0,
-      "high": 47644.8,
-      "low": 47130.1,
-      "close": 47515.6
-    },
     {
       "ts": 1796619600000,
       "open": 47515.0,
@@ -2100,8 +2093,15 @@
       "ts": 1797692400000,
       "open": 47290.4,
       "high": 47454.5,
-      "low": 47256.0,
-      "close": 47274.7
+      "low": 47243.2,
+      "close": 47247.5
+    },
+    {
+      "ts": 1797696000000,
+      "open": 47246.2,
+      "high": 47266.9,
+      "low": 47177.2,
+      "close": 47206.7
     }
   ],
   "markers": [
@@ -2228,7 +2228,7 @@
     },
     {
       "ts": 1797433200000,
-      "price": 43212.75828115566,
+      "price": 43212.75826478341,
       "side": "buy",
       "action": "exit",
       "reason": "take_profit",
@@ -2246,7 +2246,7 @@
     },
     {
       "ts": 1797609600000,
-      "price": 45720.990554903685,
+      "price": 45720.990555214965,
       "side": "buy",
       "action": "exit",
       "reason": "stop_loss",
@@ -2283,17 +2283,17 @@
     },
     "report": {
       "starting_cash": 10000.0,
-      "ending_cash": 10014.735213019108,
-      "total_return_pct": 0.14735213019108073,
-      "max_drawdown_pct": 0.729266294849903,
+      "ending_cash": 10014.735213071788,
+      "total_return_pct": 0.14735213071788156,
+      "max_drawdown_pct": 0.7292662947891217,
       "trades": 2,
       "win_rate_pct": 50.0,
-      "profit_factor": 1.2668224160457486,
-      "avg_trade_pnl": 7.36760650955441,
-      "worst_trade_pnl": -55.22479421887238,
-      "best_trade_pnl": 69.9600072379812,
+      "profit_factor": 1.2668224170044384,
+      "avg_trade_pnl": 7.367606535893387,
+      "worst_trade_pnl": -55.224794217877374,
+      "best_trade_pnl": 69.96000728966415,
       "consecutive_losses": 1,
-      "total_fees": 7.937315130116793,
+      "total_fees": 7.9373150877656204,
       "total_funding_cost": 0.0
     }
   },
