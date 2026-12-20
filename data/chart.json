@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-20T05:58:42Z",
+  "generated_at": "2026-12-20T06:03:46Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
-    {
-      "ts": 1796666400000,
-      "open": 47318.6,
-      "high": 48272.1,
-      "low": 47311.0,
-      "close": 47473.5
-    },
     {
       "ts": 1796670000000,
       "open": 47473.4,
@@ -2099,9 +2092,16 @@
     {
       "ts": 1797742800000,
       "open": 46402.6,
-      "high": 46484.2,
+      "high": 46497.6,
       "low": 46287.6,
-      "close": 46474.8
+      "close": 46470.2
+    },
+    {
+      "ts": 1797746400000,
+      "open": 46470.2,
+      "high": 46531.3,
+      "low": 46470.1,
+      "close": 46499.6
     }
   ],
   "markers": [
@@ -2228,7 +2228,7 @@
     },
     {
       "ts": 1797433200000,
-      "price": 43212.758445542626,
+      "price": 43212.758541932744,
       "side": "buy",
       "action": "exit",
       "reason": "take_profit",
@@ -2246,7 +2246,7 @@
     },
     {
       "ts": 1797609600000,
-      "price": 45720.990551778246,
+      "price": 45720.99054994561,
       "side": "buy",
       "action": "exit",
       "reason": "stop_loss",
@@ -2283,17 +2283,17 @@
     },
     "report": {
       "starting_cash": 10000.0,
-      "ending_cash": 10014.735212490192,
-      "total_return_pct": 0.14735212490191163,
-      "max_drawdown_pct": 0.7292662954598911,
+      "ending_cash": 10014.735212180058,
+      "total_return_pct": 0.14735212180057022,
+      "max_drawdown_pct": 0.7292662958175796,
       "trades": 2,
       "win_rate_pct": 50.0,
-      "profit_factor": 1.2668224064199693,
-      "avg_trade_pnl": 7.367606245096226,
-      "worst_trade_pnl": -55.22479422886147,
-      "best_trade_pnl": 69.96000671905392,
+      "profit_factor": 1.2668224007757911,
+      "avg_trade_pnl": 7.36760609002836,
+      "worst_trade_pnl": -55.22479423471874,
+      "best_trade_pnl": 69.96000641477546,
       "consecutive_losses": 1,
-      "total_fees": 7.937315555347453,
+      "total_fees": 7.93731580468623,
       "total_funding_cost": 0.0
     }
   },
