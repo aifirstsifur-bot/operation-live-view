@@ -1,10 +1,10 @@
 {
-  "published_at": "2026-12-20T22:30:19Z",
+  "published_at": "2026-12-20T22:35:22Z",
   "source": "quant-trading-okx",
   "mode": "paper",
   "payload_type": "decision",
   "payload": {
-    "action": "hold_position",
+    "action": "exit",
     "strategy": "trend-long-short",
     "instId": "BTC-USDT",
     "position": {
@@ -19,11 +19,19 @@
       "reason": "uptrend SMA cross; regime=bullish"
     },
     "decision": {
-      "should_exit": false,
-      "reason": "hold_position",
-      "exit_price": null
+      "should_exit": true,
+      "reason": "stop_loss",
+      "exit_price": 46123.59053657124
     },
     "execute": false,
-    "state_path": "data/auto_trade_state.json"
+    "state_path": "data/auto_trade_state.json",
+    "order": {
+      "side": "sell",
+      "size": 0.06933760064977948,
+      "price": 46123.59053657124,
+      "reduce_only": true,
+      "reason": "stop_loss"
+    },
+    "dry_run": true
   }
 }
