@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-21T10:59:12Z",
+  "generated_at": "2026-12-21T11:04:15Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
-    {
-      "ts": 1796770800000,
-      "open": 47564.6,
-      "high": 47597.8,
-      "low": 47222.2,
-      "close": 47329.6
-    },
     {
       "ts": 1796774400000,
       "open": 47329.6,
@@ -2101,7 +2094,14 @@
       "open": 45342.1,
       "high": 45372.0,
       "low": 45088.0,
-      "close": 45164.7
+      "close": 45120.1
+    },
+    {
+      "ts": 1797850800000,
+      "open": 45120.1,
+      "high": 45147.6,
+      "low": 45077.0,
+      "close": 45123.7
     }
   ],
   "markers": [
@@ -2244,7 +2244,7 @@
     },
     {
       "ts": 1797433200000,
-      "price": 43212.75876740286,
+      "price": 43212.758384349625,
       "side": "buy",
       "action": "exit",
       "reason": "take_profit",
@@ -2262,7 +2262,7 @@
     },
     {
       "ts": 1797609600000,
-      "price": 45720.99054565881,
+      "price": 45720.99055294169,
       "side": "buy",
       "action": "exit",
       "reason": "stop_loss",
@@ -2280,7 +2280,7 @@
     },
     {
       "ts": 1797800400000,
-      "price": 46144.08690853654,
+      "price": 46144.08690847767,
       "side": "sell",
       "action": "exit",
       "reason": "stop_loss",
@@ -2317,17 +2317,17 @@
     },
     "report": {
       "starting_cash": 10000.0,
-      "ending_cash": 9956.70111521081,
-      "total_return_pct": -0.43298884789190195,
-      "max_drawdown_pct": 1.3045273686936385,
+      "ending_cash": 9956.701116436792,
+      "total_return_pct": -0.43298883563207546,
+      "max_drawdown_pct": 1.3045273672740305,
       "trades": 3,
       "win_rate_pct": 33.33333333333333,
-      "profit_factor": 0.617699903283376,
-      "avg_trade_pnl": -14.432961596397144,
-      "worst_trade_pnl": -58.034096243795354,
-      "best_trade_pnl": 69.96000570302385,
+      "profit_factor": 0.6176999140513366,
+      "avg_trade_pnl": -14.432961187736034,
+      "worst_trade_pnl": -58.034096250289494,
+      "best_trade_pnl": 69.96000691222443,
       "consecutive_losses": 2,
-      "total_fees": 14.315350795198597,
+      "total_fees": 14.315349804595737,
       "total_funding_cost": 0.0
     }
   },
