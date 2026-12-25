@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-25T17:57:47Z",
+  "generated_at": "2026-12-25T18:02:51Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
-    {
-      "ts": 1797141600000,
-      "open": 48438.7,
-      "high": 48668.2,
-      "low": 48344.1,
-      "close": 48364.3
-    },
     {
       "ts": 1797145200000,
       "open": 48366.4,
@@ -2101,7 +2094,14 @@
       "open": 49539.8,
       "high": 49560.9,
       "low": 49280.1,
-      "close": 49358.3
+      "close": 49402.7
+    },
+    {
+      "ts": 1798221600000,
+      "open": 49401.4,
+      "high": 49433.1,
+      "low": 49382.8,
+      "close": 49402.4
     }
   ],
   "markers": [
@@ -2244,7 +2244,7 @@
     },
     {
       "ts": 1797800400000,
-      "price": 46144.086736065845,
+      "price": 46144.08671955309,
       "side": "sell",
       "action": "exit",
       "reason": "stop_loss",
@@ -2281,17 +2281,17 @@
     },
     "report": {
       "starting_cash": 10000.0,
-      "ending_cash": 9942.051294297624,
-      "total_return_pct": -0.5794870570237642,
-      "max_drawdown_pct": 0.5794870570237617,
+      "ending_cash": 9942.051294479095,
+      "total_return_pct": -0.5794870552090492,
+      "max_drawdown_pct": 0.579487055209047,
       "trades": 1,
       "win_rate_pct": 0.0,
       "profit_factor": 0.0,
-      "avg_trade_pnl": -57.94870570237646,
-      "worst_trade_pnl": -57.94870570237646,
-      "best_trade_pnl": -57.94870570237646,
+      "avg_trade_pnl": -57.94870552090451,
+      "worst_trade_pnl": -57.94870552090451,
+      "best_trade_pnl": -57.94870552090451,
       "consecutive_losses": 1,
-      "total_fees": 6.368648550470971,
+      "total_fees": 6.368648405300545,
       "total_funding_cost": 0.0
     }
   },
