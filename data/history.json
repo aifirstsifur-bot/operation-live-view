@@ -1,5 +1,36 @@
 [
   {
+    "published_at": "2026-12-27T09:00:23Z",
+    "source": "quant-trading-okx",
+    "mode": "paper",
+    "payload_type": "decision",
+    "payload": {
+      "action": "entry",
+      "strategy": "trend-long-short",
+      "instId": "BTC-USDT",
+      "signal": "buy",
+      "reason": "uptrend SMA cross; regime=bullish",
+      "stop_price": 49189.75182165507,
+      "take_profit_price": 50507.62226751741,
+      "regime": "bullish",
+      "size_multiplier": 1.0,
+      "last_close": 49716.9,
+      "execute": false,
+      "state_path": "data/auto_trade_state.json",
+      "position_side": "long",
+      "order": {
+        "side": "buy",
+        "size": 0.09484999105371654,
+        "base_size": 0.09484999105371654,
+        "size_multiplier": 1.0,
+        "price": 49716.9,
+        "reduce_only": false,
+        "reason": "uptrend SMA cross; regime=bullish"
+      },
+      "dry_run": true
+    }
+  },
+  {
     "published_at": "2026-12-27T08:55:19Z",
     "source": "quant-trading-okx",
     "mode": "paper",
@@ -2221,35 +2252,6 @@
   },
   {
     "published_at": "2026-12-27T00:39:24Z",
-    "source": "quant-trading-okx",
-    "mode": "paper",
-    "payload_type": "decision",
-    "payload": {
-      "action": "hold_position",
-      "strategy": "trend-long-short",
-      "instId": "BTC-USDT",
-      "position": {
-        "strategy": "trend-long-short",
-        "inst_id": "BTC-USDT",
-        "side": "long",
-        "size": 0.07875058922317905,
-        "entry_price": 49490.6,
-        "entry_ts": 1798308000000,
-        "stop_price": 48855.68411564642,
-        "take_profit_price": 50442.97382653036,
-        "reason": "uptrend SMA cross; regime=bullish"
-      },
-      "decision": {
-        "should_exit": false,
-        "reason": "hold_position",
-        "exit_price": null
-      },
-      "execute": false,
-      "state_path": "data/auto_trade_state.json"
-    }
-  },
-  {
-    "published_at": "2026-12-27T00:34:20Z",
     "source": "quant-trading-okx",
     "mode": "paper",
     "payload_type": "decision",

@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-27T08:55:19Z",
+  "generated_at": "2026-12-27T09:00:23Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
-    {
-      "ts": 1797282000000,
-      "open": 46515.7,
-      "high": 46545.2,
-      "low": 46150.0,
-      "close": 46397.6
-    },
     {
       "ts": 1797285600000,
       "open": 46400.0,
@@ -2101,7 +2094,14 @@
       "open": 49613.5,
       "high": 49898.5,
       "low": 49540.4,
-      "close": 49824.5
+      "close": 49768.9
+    },
+    {
+      "ts": 1798362000000,
+      "open": 49769.0,
+      "high": 49775.0,
+      "low": 49714.4,
+      "close": 49722.4
     }
   ],
   "markers": [
@@ -2250,6 +2250,14 @@
       "strategy": "trend-long-short"
     },
     {
+      "ts": 1798362000000,
+      "price": 49716.9,
+      "side": "buy",
+      "action": "entry",
+      "reason": "uptrend SMA cross; regime=bullish",
+      "strategy": "trend-long-short"
+    },
+    {
       "ts": 1797793200000,
       "price": 46897.63709999999,
       "side": "buy",
@@ -2260,7 +2268,7 @@
     },
     {
       "ts": 1797800400000,
-      "price": 46144.07467855835,
+      "price": 46144.07215204838,
       "side": "sell",
       "action": "exit",
       "reason": "stop_loss",
@@ -2278,10 +2286,28 @@
     },
     {
       "ts": 1798322400000,
-      "price": 48968.18903695154,
+      "price": 48968.18903688843,
       "side": "sell",
       "action": "exit",
       "reason": "stop_loss",
+      "strategy": "trend-long-short",
+      "source": "backtest"
+    },
+    {
+      "ts": 1798362000000,
+      "price": 49747.2612,
+      "side": "buy",
+      "action": "entry",
+      "reason": "backtest long entry",
+      "strategy": "trend-long-short",
+      "source": "backtest"
+    },
+    {
+      "ts": 1798362000000,
+      "price": 49697.5388,
+      "side": "sell",
+      "action": "exit",
+      "reason": "end_of_data",
       "strategy": "trend-long-short",
       "source": "backtest"
     }
@@ -2315,17 +2341,17 @@
     },
     "report": {
       "starting_cash": 10000.0,
-      "ending_cash": 9883.113077575681,
-      "total_return_pct": -1.1688692242431853,
-      "max_drawdown_pct": 1.1688692242431897,
-      "trades": 2,
+      "ending_cash": 9869.129975103133,
+      "total_return_pct": -1.308700248968675,
+      "max_drawdown_pct": 1.1921741650211517,
+      "trades": 3,
       "win_rate_pct": 0.0,
       "profit_factor": 0.0,
-      "avg_trade_pnl": -58.44346121215942,
-      "worst_trade_pnl": -58.938349229527226,
-      "best_trade_pnl": -57.94857319479161,
+      "avg_trade_pnl": -43.62334163228942,
+      "worst_trade_pnl": -58.93834939323711,
+      "best_trade_pnl": -13.983130073702627,
       "consecutive_losses": 2,
-      "total_fees": 13.760591068817076,
+      "total_fees": 23.082655593774216,
       "total_funding_cost": 0.0
     }
   },
