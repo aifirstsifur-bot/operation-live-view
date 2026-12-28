@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-27T23:56:04Z",
+  "generated_at": "2026-12-28T00:01:08Z",
   "instId": "BTC-USDT",
   "bar": "1H",
   "candles": [
-    {
-      "ts": 1797336000000,
-      "open": 45351.9,
-      "high": 46184.6,
-      "low": 45351.9,
-      "close": 45874.6
-    },
     {
       "ts": 1797339600000,
       "open": 45879.8,
@@ -2101,7 +2094,14 @@
       "open": 49580.2,
       "high": 49660.0,
       "low": 48919.8,
-      "close": 49245.1
+      "close": 49282.7
+    },
+    {
+      "ts": 1798416000000,
+      "open": 49282.5,
+      "high": 49282.5,
+      "low": 49200.0,
+      "close": 49200.0
     }
   ],
   "markers": [
@@ -2276,7 +2276,7 @@
     },
     {
       "ts": 1797800400000,
-      "price": 46144.07689838722,
+      "price": 46144.085470954604,
       "side": "sell",
       "action": "exit",
       "reason": "stop_loss",
@@ -2294,7 +2294,7 @@
     },
     {
       "ts": 1798322400000,
-      "price": 48968.18903700699,
+      "price": 48968.18903722113,
       "side": "sell",
       "action": "exit",
       "reason": "stop_loss",
@@ -2312,7 +2312,7 @@
     },
     {
       "ts": 1798412400000,
-      "price": 49121.53205485468,
+      "price": 49121.53205492514,
       "side": "sell",
       "action": "exit",
       "reason": "stop_loss",
@@ -2349,17 +2349,17 @@
     },
     "report": {
       "starting_cash": 10000.0,
-      "ending_cash": 9822.744762669556,
-      "total_return_pct": -1.772552373304448,
-      "max_drawdown_pct": 1.7725523733044428,
+      "ending_cash": 9822.74466958621,
+      "total_return_pct": -1.7725533041378916,
+      "max_drawdown_pct": 1.7725533041378911,
       "trades": 3,
       "win_rate_pct": 0.0,
       "profit_factor": 0.0,
-      "avg_trade_pnl": -59.08507911014785,
-      "worst_trade_pnl": -60.36829065518675,
-      "best_trade_pnl": -57.94859758956813,
+      "avg_trade_pnl": -59.085110137929384,
+      "worst_trade_pnl": -60.36829008452325,
+      "best_trade_pnl": -57.94869179906258,
       "consecutive_losses": 3,
-      "total_fees": 22.532237770414064,
+      "total_fees": 22.53231298459402,
       "total_funding_cost": 0.0
     }
   },
