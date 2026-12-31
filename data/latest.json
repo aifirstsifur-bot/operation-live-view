@@ -1,5 +1,5 @@
 {
-  "published_at": "2026-12-31T01:49:45Z",
+  "published_at": "2026-12-31T01:54:49Z",
   "source": "quant-trading-okx",
   "mode": "paper",
   "payload_type": "decision",
@@ -13,7 +13,7 @@
     "take_profit_price": null,
     "regime": "neutral",
     "size_multiplier": 0.0,
-    "last_close": 50764.4,
+    "last_close": 50923.8,
     "execute": false,
     "state_path": "data/auto_trade_state.json"
   }
